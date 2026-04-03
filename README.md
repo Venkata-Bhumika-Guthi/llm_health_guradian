@@ -159,7 +159,7 @@ At least one monitor creates an actionable incident automatically.
 
 Security Considerations
 
-Never commit .env files
+Never ever commit .env files
 
 Never commit API keys
 
